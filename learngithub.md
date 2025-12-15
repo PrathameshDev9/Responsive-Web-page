@@ -16,4 +16,6 @@ Well re-learnning git-github.
         (git commit -m "Message to commit") to commit and add for changes !  
     2.3 C - Commited 
     2.4 M - Modified 
-        
+
+Some additional commands to know 
+git log --oneline -> giv logs of total commits/checkpoints        

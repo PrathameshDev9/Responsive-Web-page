@@ -1,3 +1,6 @@
 
 Doubts
 1.What is git branching ?   
+  1.1. How to branch from Main (git branch brachname).
+  1.2. How to directly branch without name (git checkout -b branchname) 
+  

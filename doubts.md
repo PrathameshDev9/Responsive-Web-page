@@ -8,4 +8,6 @@ Doubts
 2. what is stashing. 
 
 3. What is git merge 
-3. what is git conflict.(resolved.)
+3. what is git conflict.(resolved.!)
+
+4. applied (git stash apply) 

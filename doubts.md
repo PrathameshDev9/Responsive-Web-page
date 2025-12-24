@@ -11,3 +11,6 @@ Doubts
 3. what is git conflict.(resolved.!)
 
 4. applied (git stash apply) 
+3. what is git conflict.
+
+4. Git stash. 

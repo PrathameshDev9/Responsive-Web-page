@@ -6,3 +6,5 @@ Doubts
 
 
 2. what is stashing. 
+
+3. What is git merge 

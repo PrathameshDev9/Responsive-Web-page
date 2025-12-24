@@ -20,6 +20,3 @@ Well re-learnning git-github.
 
 Some additional commands to know 
 git log --oneline -> giv logs of total commits/checkpoints      
-
-Doubts
-1.What is git branching ? 

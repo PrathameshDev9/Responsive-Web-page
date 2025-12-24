@@ -9,3 +9,5 @@ Doubts
 
 3. What is git merge 
 3. what is git conflict.
+
+4. Git stash. 

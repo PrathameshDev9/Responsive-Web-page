@@ -17,5 +17,9 @@ Well re-learnning git-github.
     2.3 C - Commited 
     2.4 M - Modified 
 
+
 Some additional commands to know 
-git log --oneline -> giv logs of total commits/checkpoints        
+git log --oneline -> giv logs of total commits/checkpoints      
+
+Doubts
+1.What is git branching ? 
